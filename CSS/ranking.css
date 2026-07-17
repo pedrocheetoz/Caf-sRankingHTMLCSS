@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#F8F5F2;
+    color:#3B2A1F;
+}
+
+
+
+header{
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo i{
+    font-size:35px;
+    color:#7A4B27;
+}
+
+.logo h2{
+    font-size:18px;
+    line-height:20px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#7A4B27;
+}
+
+.ativo{
+    color:#7A4B27;
+    border-bottom:3px solid #7A4B27;
+    padding-bottom:8px;
+}
+
+
+
+main{
+    width:85%;
+    margin:50px auto;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.titulo h1{
+    font-size:40px;
+    margin-bottom:10px;
+    color:#7A4B27;
+}
+
+.titulo p{
+    color:#666;
+    font-size:18px;
+}
+
+
+
+.ranking{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.posicao{
+    font-size:22px;
+    color:#7A4B27;
+    margin-bottom:20px;
+}
+
+.posicao i{
+    font-size:35px;
+    margin-bottom:10px;
+    display:block;
+}
+
+.card h2{
+    margin-bottom:20px;
+}
+
+.nota{
+
+    display:inline-block;
+
+    background:#EFE5DA;
+
+    padding:10px 25px;
+
+    border-radius:10px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+
+
+.primeiro{
+    border-top:8px solid gold;
+}
+
+.segundo{
+    border-top:8px solid silver;
+}
+
+.terceiro{
+    border-top:8px solid #CD7F32;
+}
+
+
+
+.informacoes{
+
+    margin-top:60px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.informacoes h2{
+    margin-bottom:20px;
+    color:#7A4B27;
+}
+
+.informacoes p{
+    font-size:18px;
+    line-height:32px;
+    color:#555;
+}
+
+
+
+@media(max-width:900px){
+
+header{
+
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+
+}
+
+main{
+
+    width:95%;
+
+}
+
+.titulo h1{
+
+    font-size:32px;
+
+}
+
+}

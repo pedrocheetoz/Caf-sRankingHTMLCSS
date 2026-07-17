@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliar Café</title>
+
+    <link rel="stylesheet" href="css/avaliar.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-mug-hot"></i>
+
+            <div>
+                <h2>COFFEE QUALITY</h2>
+                <h2>CHALLENGE</h2>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cafes.html">Cafés</a></li>
+                <li><a class="ativo" href="avaliar.html">Avaliar</a></li>
+                <li><a href="ranking.html">Ranking</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <div class="container">
+
+            <h1>
+                <i class="fa-solid fa-star"></i>
+                Avaliação Sensorial
+            </h1>
+
+            <form>
+
+                <label>Café</label>
+
+                <select>
+                    <option>Bourbon Amarelo</option>
+                    <option>Catuaí Vermelho</option>
+                    <option>Arara</option>
+                    <option>Mundo Novo</option>
+                </select>
+
+                <label>Aroma</label>
+                <input type="number" min="0" max="10" placeholder="Nota de 0 a 10">
+
+                <label>Sabor</label>
+                <input type="number" min="0" max="10" placeholder="Nota de 0 a 10">
+
+                <label>Acidez</label>
+                <input type="number" min="0" max="10" placeholder="Nota de 0 a 10">
+
+                <label>Corpo</label>
+                <input type="number" min="0" max="10" placeholder="Nota de 0 a 10">
+
+                <label>Finalização</label>
+                <input type="number" min="0" max="10" placeholder="Nota de 0 a 10">
+
+                <label>Observações</label>
+
+                <textarea rows="5" placeholder="Escreva sua opinião..."></textarea>
+
+                <button type="submit">
+                    <i class="fa-solid fa-floppy-disk"></i>
+                    Salvar Avaliação
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
